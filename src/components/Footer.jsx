@@ -149,10 +149,13 @@ const Footer = () => {
                 <span className="relative z-10">Privacy Policy</span>
                 <span className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></span>
               </Tooltip>
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <Tooltip
+                content="By using this site, you agree to provide accurate information, keep your account details secure, and post only genuine jobs and applications."
+                className="group relative cursor-help hover:text-white transition-colors duration-300"
+              >
                 <span className="relative z-10">Terms of Service</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </a>
+                <span className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></span>
+              </Tooltip>
               <Tooltip
                 content="We don't set our own cookies. Your sign-in, saved jobs and applications are kept in your browser's local storage."
                 className="group relative cursor-help hover:text-white transition-colors duration-300"
